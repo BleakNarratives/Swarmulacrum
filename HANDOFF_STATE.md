@@ -1,9 +1,9 @@
 # CCB Workbench v1 - Handoff State
 
 ## Workspace
-- Root Directory: /storage/emulated/0/RootBase/modules/ccb_workbench_v1/
+- Root Directory: RootBase/modules/ccb_workbench_v1/
 - Execution Wrapper: ~/bin/ccb-cli-run (and symlink ~/bin/ccb)
-- Manifest: /storage/emulated/0/RootBase/modules/ccb_workbench_v1/config/workbench_manifest.json
+- Manifest: RootBase/modules/ccb_workbench_v1/config/workbench_manifest.json
 
 ## Migrated Modules & Components
 1. Grimoire CLI -> bin/ccb-cli (wrapper at ~/bin/ccb-cli-run)

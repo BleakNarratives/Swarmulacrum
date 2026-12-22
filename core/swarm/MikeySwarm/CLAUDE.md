@@ -18,7 +18,7 @@ or give handoff instructions to the wrong recipient (terminal vs human vs A9).
 
 ## DEVICE CONTEXT
 
-Primary: Chromebook / Crostini (Debian Linux) — /home/bleaknarratives/
+Primary: Chromebook / Crostini (Debian Linux) — ~/
 Prior primary: Android A9 Termux (not owned, migrating away, still accessible)
 Inference: OpenRouter free tier (Qwen confirmed), Groq llama-3.3-70b-versatile
 NOT available: Ollama (RAM/EOF failures always)
@@ -72,10 +72,10 @@ Update ~/.puter_token on both Crostini and A9
    (see GRIMOIRE section below)
 
 3. Get Anchor off A9:
-   cp ~/.anchor.db /storage/emulated/0/Downloads/anchor_export.db
-   cp ~/.anchor_model_perf.json /storage/emulated/0/Downloads/
-   cp ~/puter_models.json /storage/emulated/0/Downloads/
-   cp ~/bin/anchor.py /storage/emulated/0/Downloads/
+   cp ~/.anchor.db /sdcard/Downloads/anchor_export.db
+   cp ~/.anchor_model_perf.json /sdcard/Downloads/
+   cp ~/puter_models.json /sdcard/Downloads/
+   cp ~/bin/anchor.py /sdcard/Downloads/
 
 4. Rotate Puter token (URGENT — was exposed)
 

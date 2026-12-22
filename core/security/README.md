@@ -49,23 +49,23 @@ Execute these steps sequentially to run a full auditing pipeline across target f
 1. Environment Verification
 Ensure your specialized databases and liability benchmarks are pre-seeded before analysis:
 
-    python /storage/emulated/0/RootBase/OutClaw/preload_constitutional_titans.py
+    python RootBase/OutClaw/preload_constitutional_titans.py
 
 2. Document Ingestion
-Place your raw analytical target files into your designated /storage/emulated/0/RootBase/OutClaw/ workspace. If you have internal agency operating rules or field manuals downloaded from a .gov source, seed them into your vault manually:
+Place your raw analytical target files into your designated RootBase/OutClaw/ workspace. If you have internal agency operating rules or field manuals downloaded from a .gov source, seed them into your vault manually:
 
-    python /storage/emulated/0/RootBase/OutClaw/ingest_govt_manual.py "DOJ Manual" "9-5.000" "Must disclose all favorable evidence" "Violation pierces good faith reliance"
+    python RootBase/OutClaw/ingest_govt_manual.py "DOJ Manual" "9-5.000" "Must disclose all favorable evidence" "Violation pierces good faith reliance"
 
 3. File Segmentation
 Execute the bundle splitter to tear down giant PDFs into the 10-page local processing chunks:
 
-    python /storage/emulated/0/RootBase/OutClaw/bundle_splitter.py
+    python RootBase/OutClaw/bundle_splitter.py
 
 4. Compile the External Precedent Package
 Run the external staging line to bundle the target chunk alongside the unyielding benchmarks of Monell, Brady, Bivens, RICO, and the Hobbs Act. 
 
-    python /storage/emulated/0/RootBase/OutClaw/external_pipeline.py
+    python RootBase/OutClaw/external_pipeline.py
 
 5. Review and Pipe
-Open the compiled text package found at /storage/emulated/0/RootBase/OutClaw/export_bundle_pages_1_to_10.txt. Copy this zero-trust prompt template directly into your external validation models to extract an objective liability risk profile rated from 0 to 10.
+Open the compiled text package found at RootBase/OutClaw/export_bundle_pages_1_to_10.txt. Copy this zero-trust prompt template directly into your external validation models to extract an objective liability risk profile rated from 0 to 10.
 

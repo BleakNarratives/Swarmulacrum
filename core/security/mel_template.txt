@@ -1,4 +1,4 @@
-cat << 'EOF' > /storage/emulated/0/RootBase/OutClaw/melissa_case.txt
+cat << 'EOF' > RootBase/OutClaw/melissa_case.txt
 Based on the provided documents, here is the text regarding the incident involving Melissa L. Stewart and Christopher Stewart:
 
 According to the documents, on March 28, 2026, officers were dispatched to 316 N B Street in Wellington, Kansas, following a report of a domestic disturbance involving Melissa Stewart and Christopher Stewart.
